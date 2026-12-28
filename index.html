@@ -45,12 +45,15 @@
       letter-spacing: -.018em; margin: 0; padding-bottom: 12px; border-bottom: 1px solid var(--teal);
     }
     section h2 span { scroll-margin-top: 24px; }
-    ol { margin: 0; padding: 0; list-style: none; counter-reset: paper; }
-    ol li { position: relative; counter-increment: paper; padding: 17px 0 17px 37px; border-bottom: 1px solid var(--rule); }
-    ol li::before {
-      content: counter(paper, decimal-leading-zero); position: absolute; left: 0; top: 22px;
-      font: 13px/1.5 Arial, Helvetica, sans-serif; font-variant-numeric: tabular-nums; color: #647779;
+    ol { margin: 0; padding: 0; list-style: none; }
+    ol li {
+      display: grid; grid-template-columns: max-content minmax(0, 1fr);
+      align-items: baseline; column-gap: 18px; padding: 17px 0; border-bottom: 1px solid var(--rule);
     }
+    ol time {
+      font: 14px/1.5 Arial, Helvetica, sans-serif; font-variant-numeric: tabular-nums; color: var(--secondary);
+    }
+    ol .details { grid-column: 2; }
     cite { display: block; font-size: clamp(20px, 1.66vw, 22px); line-height: 1.34; font-style: normal; text-wrap: pretty; }
     .details { color: var(--secondary); font-size: 15px; margin-top: 5px; line-height: 1.6; }
     .divider { padding: 0 4px; }
@@ -68,7 +71,7 @@
       main { margin-top: 36px; }
       h1 { font-size: 37px; }
       section:first-of-type { margin-top: 22px; }
-      ol li { padding-left: 29px; }
+      ol li { column-gap: 12px; }
       .details { font-size: 14px; }
     }
     @media (max-width: 480px) {
@@ -87,7 +90,6 @@
       section, section:first-of-type { margin-top: 14pt; }
       section h2 { font-size: 17pt; break-after: avoid; }
       ol li { break-inside: avoid; padding-block: 8pt; }
-      ol li::before { top: 9pt; }
       cite { font-size: 13pt; }
       .details { font-size: 10pt; }
     }
@@ -117,38 +119,47 @@
         <h2 id="positive-sectional-curvature-title"><span id="h.1pl1mhbk8ase">Positive Sectional Curvature</span></h2>
         <ol>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Positive sectional curvature on CP³ × CP³</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25632810">10.5281/zenodo.25632810</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Positive sectional curvature on S⁴ × CP³</cite>
             <div class="details">with Kefeng Liu and Siyi Wang <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.33113">arXiv:2612.33113</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Positive sectional curvature on HP² × HP²</cite>
             <div class="details">with Kefeng Liu and Yanhui Zhi <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.32132">arXiv:2612.32132</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Strongly positive curvature on the Cayley plane</cite>
             <div class="details">with Kefeng Liu and Siyi Wang <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.30040">arXiv:2612.30040</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Positive sectional curvature on CP² × CP²</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25410480">10.5281/zenodo.25410480</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Positive sectional curvature on S⁶ × RP⁶ and S⁶ × RP⁷</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25407428">10.5281/zenodo.25407428</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Strongly positive curvature on products of two equal-dimensional spheres</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25372028">10.5281/zenodo.25372028</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Positive sectional curvature on S⁶ × S⁷</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.20058">arXiv:2612.20058</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Positive sectional curvature on S⁶ × S⁶</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.19579">arXiv:2612.19579</a></div>
           </li>
@@ -159,18 +170,22 @@
         <h2 id="complex-geometry-title"><span id="h.bx7x69j86qgf">Complex Geometry</span></h2>
         <ol>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Complex structures on sphere products and nonprojective Oka manifolds</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25333983">10.5281/zenodo.25333983</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Fujita very ampleness conjecture for Fano fourfolds</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25111607">10.5281/zenodo.25111607</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Kähler–Einstein metrics on quartic hypersurfaces</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2611.38927">arXiv:2611.38927</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Exotic complex structure on CP⁶</cite>
             <div class="details">with Kefeng Liu and Wei Xia <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2611.38819">arXiv:2611.38819</a></div>
           </li>
@@ -181,18 +196,22 @@
         <h2 id="spectral-geometry-title"><span id="h.rzymremh6uyd">Spectral Geometry</span></h2>
         <ol>
           <li>
+            <time datetime="2026">2026</time>
             <cite>A spectral Riemann hypothesis for compact rank-one symmetric spaces</cite>
             <div class="details">with Jingyuan Xu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.33218">arXiv:2612.33218</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>A half-plane bound for spectral zeta zeros on round spheres</cite>
             <div class="details">with Jingyuan Xu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.33189">arXiv:2612.33189</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Real projective space is determined by the spectrum on forms of any one degree</cite>
             <div class="details">with Kefeng Liu and Yanhui Zhi <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.23989">arXiv:2612.23989</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>A proof of the spectral rigidity for complex projective space</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2611.03536">arXiv:2611.03536</a></div>
           </li>
@@ -203,26 +222,32 @@
         <h2 id="moduli-space-of-curves-title"><span id="h.6guwuyo7yk71">Moduli Space of Curves</span></h2>
         <ol>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Two conjectures on Lorentzian polynomial and balancing inequality for Witten r-spin numbers</cite>
             <div class="details">with K. Liu, K. Wei <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.38730">arXiv:2612.38730</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Lorentzian polynomial for the BGW quadratic</cite>
             <div class="details">with X. Huang, K. Liu and Y. Zhi <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.36887">arXiv:2612.36887</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Lorentzian polynomiality and a local limit theorem for super intersection numbers</cite>
             <div class="details">with X. Huang, K. Liu and Y. Zhi <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.34947">arXiv:2612.34947</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>The super Weil–Petersson asymptotic expansion and the coefficients</cite>
             <div class="details">with Xuanyu Huang and Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2611.06621">arXiv:2611.06621</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Balancing tautological intersection numbers</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2610.39462">arXiv:2610.39462</a></div>
           </li>
           <li>
+            <time datetime="2026">2026</time>
             <cite>Uniform asymptotics and the Weil–Petersson constant</cite>
             <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2610.33752">arXiv:2610.33752</a></div>
           </li>
