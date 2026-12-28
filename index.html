@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hao Xu — Publications</title>
+  <meta name="description" content="Hao Xu, professor at Chongqing University of Technology. Publications in differential geometry, moduli spaces of curves, positive sectional curvature, complex geometry and spectral geometry.">
+  <link rel="canonical" href="https://mathxuhao.github.io/">
+  <style>
+    :root {
+      --ink: #192e40;
+      --teal: #075e61;
+      --secondary: #495e6d;
+      --rule: #d3dddb;
+      --serif: Georgia, "Times New Roman", serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #fdfdfb; font: 16px/1.6 Arial, Helvetica, sans-serif; }
+    a { color: var(--teal); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+    a:hover, a:focus-visible { color: #983b27; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .skip { position: absolute; top: -10rem; left: 1rem; background: white; padding: .5rem; }
+    .skip:focus { top: .5rem; }
+    .page {
+      width: min(1120px, 89%); margin: 0 auto; padding: clamp(36px, 6vw, 82px) 0 42px;
+      display: grid; grid-template-columns: minmax(230px, 26%) minmax(0, 1fr);
+      gap: clamp(42px, 7vw, 94px); align-items: start;
+    }
+    header { position: sticky; top: 32px; }
+    .name, h1, h2, cite { font-family: var(--serif); font-weight: normal; }
+    .name { font-size: clamp(42px, 4vw, 55px); line-height: 1.1; letter-spacing: -.035em; text-decoration: none; color: var(--ink); }
+    .field { font: italic 19px/1.5 var(--serif); margin: 6px 0 22px; color: var(--teal); }
+    .bio { margin: 0; max-width: 32ch; color: var(--secondary); line-height: 1.65; }
+    nav { margin: 32px 0 24px; padding: 21px 0; border-block: 1px solid var(--rule); }
+    nav h2 { font: bold 12px/1.6 Arial, Helvetica, sans-serif; color: var(--secondary); letter-spacing: .13em; text-transform: uppercase; margin: 0 0 10px; }
+    nav ul { list-style: none; padding: 0; margin: 0; font-size: 15px; }
+    nav a { display: block; padding: 5px 0; text-decoration: none; }
+    nav a:hover, nav a:focus-visible { text-decoration: underline; }
+    .github { font-size: 14px; }
+    h1 { font-size: clamp(42px, 4vw, 55px); letter-spacing: -.035em; line-height: 1.1; margin: 0; }
+    section { scroll-margin-top: 24px; margin-top: 44px; }
+    section:first-of-type { margin-top: 30px; }
+    section h2 {
+      color: var(--teal); font-size: clamp(25px, 2.45vw, 31px); line-height: 1.24;
+      letter-spacing: -.018em; margin: 0; padding-bottom: 12px; border-bottom: 1px solid var(--teal);
+    }
+    section h2 span { scroll-margin-top: 24px; }
+    ol { margin: 0; padding: 0; list-style: none; counter-reset: paper; }
+    ol li { position: relative; counter-increment: paper; padding: 17px 0 17px 37px; border-bottom: 1px solid var(--rule); }
+    ol li::before {
+      content: counter(paper, decimal-leading-zero); position: absolute; left: 0; top: 22px;
+      font: 13px/1.5 Arial, Helvetica, sans-serif; font-variant-numeric: tabular-nums; color: #647779;
+    }
+    cite { display: block; font-size: clamp(20px, 1.66vw, 22px); line-height: 1.34; font-style: normal; text-wrap: pretty; }
+    .details { color: var(--secondary); font-size: 15px; margin-top: 5px; line-height: 1.6; }
+    .divider { padding: 0 4px; }
+    .details a { white-space: nowrap; }
+    footer { margin-top: 25px; text-align: right; font-size: 14px; }
+    @media (max-width: 840px) {
+      .page { display: block; max-width: 690px; width: 90%; }
+      header { position: static; }
+      .field { margin-bottom: 12px; }
+      .bio { max-width: 60ch; }
+      nav { margin: 20px 0 12px; padding: 15px 0; }
+      nav h2 { display: none; }
+      nav ul { display: flex; flex-wrap: wrap; column-gap: 22px; }
+      nav a { text-decoration: underline; padding-block: 4px; }
+      main { margin-top: 36px; }
+      h1 { font-size: 37px; }
+      section:first-of-type { margin-top: 22px; }
+      ol li { padding-left: 29px; }
+      .details { font-size: 14px; }
+    }
+    @media (max-width: 480px) {
+      nav ul { display: block; }
+      .details a { width: fit-content; display: block; white-space: normal; overflow-wrap: anywhere; }
+      .divider { display: none; }
+    }
+    @media print {
+      body { background: white; }
+      .page { display: block; width: 100%; padding: 0; }
+      header { position: static; }
+      nav, footer, .github, .skip { display: none; }
+      .bio { max-width: none; }
+      .name, h1 { font-size: 24pt; }
+      h1 { margin-top: 18pt; }
+      section, section:first-of-type { margin-top: 14pt; }
+      section h2 { font-size: 17pt; break-after: avoid; }
+      ol li { break-inside: avoid; padding-block: 8pt; }
+      ol li::before { top: 9pt; }
+      cite { font-size: 13pt; }
+      .details { font-size: 10pt; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#publications">Skip to publications</a>
+  <div class="page">
+    <header>
+      <a class="name" href="#top">Hao Xu</a>
+      <p class="field">Differential Geometry</p>
+      <p class="bio">I am a professor at <a href="https://msrc.cqut.edu.cn/">Mathematical Science Research Center</a>, Chongqing University of Technology.</p>
+      <nav aria-label="Publication topics">
+        <h2>Research areas</h2>
+        <ul>
+          <li><a href="#moduli-space-of-curves">Moduli Space of Curves</a></li>
+          <li><a href="#positive-sectional-curvature">Positive Sectional Curvature</a></li>
+          <li><a href="#complex-geometry">Complex Geometry</a></li>
+          <li><a href="#spectral-geometry">Spectral Geometry</a></li>
+        </ul>
+      </nav>
+      <a class="github" href="https://github.com/mathxuhao">GitHub profile <span aria-hidden="true">↗</span></a>
+    </header>
+    <main id="publications">
+      <h1>Publications</h1>
+      <section id="moduli-space-of-curves" aria-labelledby="moduli-space-of-curves-title">
+        <h2 id="moduli-space-of-curves-title"><span id="h.6guwuyo7yk71">Moduli Space of Curves</span></h2>
+        <ol>
+          <li>
+            <cite>Two conjectures on Lorentzian polynomial and balancing inequality for Witten r-spin numbers</cite>
+            <div class="details">with K. Liu, K. Wei <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.38730">arXiv:2612.38730</a></div>
+          </li>
+          <li>
+            <cite>Lorentzian polynomial for the BGW quadratic</cite>
+            <div class="details">with X. Huang, K. Liu and Y. Zhi <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.36887">arXiv:2612.36887</a></div>
+          </li>
+          <li>
+            <cite>Lorentzian polynomiality and a local limit theorem for super intersection numbers</cite>
+            <div class="details">with X. Huang, K. Liu and Y. Zhi <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.34947">arXiv:2612.34947</a></div>
+          </li>
+          <li>
+            <cite>The super Weil–Petersson asymptotic expansion and the coefficients</cite>
+            <div class="details">with Xuanyu Huang and Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2611.06621">arXiv:2611.06621</a></div>
+          </li>
+          <li>
+            <cite>Balancing tautological intersection numbers</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2610.39462">arXiv:2610.39462</a></div>
+          </li>
+          <li>
+            <cite>Uniform asymptotics and the Weil–Petersson constant</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2610.33752">arXiv:2610.33752</a></div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="positive-sectional-curvature" aria-labelledby="positive-sectional-curvature-title">
+        <h2 id="positive-sectional-curvature-title"><span id="h.1pl1mhbk8ase">Positive Sectional Curvature</span></h2>
+        <ol>
+          <li>
+            <cite>Positive sectional curvature on CP³ × CP³</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25632810">10.5281/zenodo.25632810</a></div>
+          </li>
+          <li>
+            <cite>Positive sectional curvature on S⁴ × CP³</cite>
+            <div class="details">with Kefeng Liu and Siyi Wang <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.33113">arXiv:2612.33113</a></div>
+          </li>
+          <li>
+            <cite>Positive sectional curvature on HP² × HP²</cite>
+            <div class="details">with Kefeng Liu and Yanhui Zhi <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.32132">arXiv:2612.32132</a></div>
+          </li>
+          <li>
+            <cite>Strongly positive curvature on the Cayley plane</cite>
+            <div class="details">with Kefeng Liu and Siyi Wang <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.30040">arXiv:2612.30040</a></div>
+          </li>
+          <li>
+            <cite>Positive sectional curvature on CP² × CP²</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25410480">10.5281/zenodo.25410480</a></div>
+          </li>
+          <li>
+            <cite>Positive sectional curvature on S⁶ × RP⁶ and S⁶ × RP⁷</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25407428">10.5281/zenodo.25407428</a></div>
+          </li>
+          <li>
+            <cite>Strongly positive curvature on products of two equal-dimensional spheres</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25372028">10.5281/zenodo.25372028</a></div>
+          </li>
+          <li>
+            <cite>Positive sectional curvature on S⁶ × S⁷</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.20058">arXiv:2612.20058</a></div>
+          </li>
+          <li>
+            <cite>Positive sectional curvature on S⁶ × S⁶</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.19579">arXiv:2612.19579</a></div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="complex-geometry" aria-labelledby="complex-geometry-title">
+        <h2 id="complex-geometry-title"><span id="h.bx7x69j86qgf">Complex Geometry</span></h2>
+        <ol>
+          <li>
+            <cite>Complex structures on sphere products and nonprojective Oka manifolds</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25333983">10.5281/zenodo.25333983</a></div>
+          </li>
+          <li>
+            <cite>Fujita very ampleness conjecture for Fano fourfolds</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://zenodo.org/records/25111607">10.5281/zenodo.25111607</a></div>
+          </li>
+          <li>
+            <cite>Kähler–Einstein metrics on quartic hypersurfaces</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2611.38927">arXiv:2611.38927</a></div>
+          </li>
+          <li>
+            <cite>Exotic complex structure on CP⁶</cite>
+            <div class="details">with Kefeng Liu and Wei Xia <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2611.38819">arXiv:2611.38819</a></div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="spectral-geometry" aria-labelledby="spectral-geometry-title">
+        <h2 id="spectral-geometry-title"><span id="h.rzymremh6uyd">Spectral Geometry</span></h2>
+        <ol>
+          <li>
+            <cite>A spectral Riemann hypothesis for compact rank-one symmetric spaces</cite>
+            <div class="details">with Jingyuan Xu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.33218">arXiv:2612.33218</a></div>
+          </li>
+          <li>
+            <cite>A half-plane bound for spectral zeta zeros on round spheres</cite>
+            <div class="details">with Jingyuan Xu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.33189">arXiv:2612.33189</a></div>
+          </li>
+          <li>
+            <cite>Real projective space is determined by the spectrum on forms of any one degree</cite>
+            <div class="details">with Kefeng Liu and Yanhui Zhi <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2612.23989">arXiv:2612.23989</a></div>
+          </li>
+          <li>
+            <cite>A proof of the spectral rigidity for complex projective space</cite>
+            <div class="details">with Kefeng Liu <span class="divider" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2611.03536">arXiv:2611.03536</a></div>
+          </li>
+        </ol>
+      </section>
+      <footer><a href="#top">Back to top ↑</a></footer>
+    </main>
+  </div>
+</body>
+</html>
